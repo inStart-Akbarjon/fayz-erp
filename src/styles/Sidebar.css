@@ -1,0 +1,71 @@
+/* Боковая панель */я
+.sidebar {
+    width: 250px;
+    background-color: white;
+    height: calc(100vh - 10vh);
+    color: #1a264e;
+    position: fixed;
+    top: 10vh; /* Изменено: теперь сайдбар начинается под навбаром */
+    left: -250px; /* По умолчанию скрыта */
+    border-right: 2px solid #00239729;
+    transition: left 0.3s ease-in-out;
+    padding-top: 20px; /* Уменьшен отступ сверху */
+    z-index: 1001;
+}
+
+/* Когда сайдбар открыт */
+.sidebar.open {
+    left: 0;
+}
+
+/* Элементы списка */
+.sidebar-item {
+    padding: 10px 25px;
+}
+.sidebar-link:hover {
+    color: rgb(0, 62, 195);
+}
+
+/* Ссылки */
+.sidebar-link {
+    color: #1a264e;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    transition: 200ms;
+}
+
+/* Иконки */
+.sidebar-icon {
+    margin-right: 12px;
+}
+
+/* Кнопка бургер-меню */
+.sidebar-toggle {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: none;
+    align-items: center;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1100;
+}
+
+/* Для мобильных устройств */
+@media (max-width: 768px) {
+    .sidebar {
+        top: 10vh; /* Сохраняем позицию под навбаром */
+        height: calc(100vh - 10vh); /* Корректируем высоту */
+        width: 200px;
+        left: -200px;
+    }
+
+    .sidebar.open {
+        left: 0;
+        width: 200px;
+    }
+}

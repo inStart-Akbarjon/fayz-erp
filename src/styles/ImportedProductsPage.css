@@ -1,0 +1,158 @@
+.product-summary-i {
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.flex-space-i {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.group-button {
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+    .product-summary-i {
+        padding: 5px;
+        margin: 10px;
+    }
+
+    .group-button {
+        display: flex;
+        gap: 35px;
+    }
+
+    .flex-space-i {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .input {
+        margin-bottom: 8px;
+    }
+
+    /* Адаптация выпадающего меню */
+    .dropdown {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .dropdown button {
+        width: 100%;
+        text-align: left;
+    }
+
+    /* Адаптация таблицы продуктов */
+    .product-table {
+        overflow-x: auto;
+    }
+
+    .product-table table {
+        min-width: 600px;
+    }
+
+    /* Адаптация кнопок действий */
+    .action-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .action-buttons button {
+        width: 100%;
+    }
+
+    .imported-products-page {
+        margin-top: 12vh;
+        padding: 10px;
+    }
+
+    .filters-container {
+        flex-direction: column;
+        padding: 0px;
+    }
+
+    .filters-container select {
+        width: 100%;
+    }
+
+    .product-summary-i {
+        padding: 15px;
+        margin: 10px 0;
+    }
+
+    .product-summary-a {
+        display: none;
+    }
+
+    .product-item {
+        text-align: center;
+    }
+
+
+    .group-button {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+        width: 100%;
+    }
+
+    .group-button button {
+        width: 100%;
+        margin: 0;
+        font-size: 12px;
+        padding: 8px 5px;
+    }
+
+    .info {
+        width: 100%;
+        margin: 5px 0;
+        text-align: center;
+    }
+    .charts-container {
+        margin-top: -70px;
+    }
+}
+
+/* Дополнительные стили для очень маленьких экранов */
+@media (max-width: 480px) {
+    .product-summary-i {
+        padding: 20px;
+        margin: 5px;
+    }
+
+    .input {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .imported-products-page {
+        margin-top: 11vh;
+    }
+
+    .chart-legend {
+        font-size: 12px;
+    }
+
+    .product-summary.flex-space {
+        font-size: 14px;
+    }
+}

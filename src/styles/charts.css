@@ -1,0 +1,14 @@
+.chart-container2 {
+  width: 50%;
+  border: 1px solid #dddddd22;
+  border-radius: 8px;
+  margin-bottom: 3%;
+}
+
+.title {
+  text-align: center;
+  color: black;
+  margin-top: 6%;
+  margin-bottom: 3%;
+  font-size: 22px;
+}
