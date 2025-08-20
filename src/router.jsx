@@ -14,6 +14,9 @@ import ComprehensiveReportsPage from "./components/pages/WarehouseReports/Compre
 import BonusRateTable from "./components/pages/Clients/Bonus/BonusRateTable";
 import AllProductValueTable from "./components/pages/Suppliers/AllProductValueTable";
 import AllProductsValueTable from "./components/pages/Clients/AllProductsValueTable";
+import MoneyActionsLayout from './components/pages/MoneyActions/MoneyActionsLayout'
+import EmployeeList from "./components/pages/MoneyActions/EmployeeDebt/EmployeeList";
+
 // import Clients from "./pages/Clients";
 export default function AppRouter() {
   return (
@@ -33,6 +36,8 @@ export default function AppRouter() {
       <Route path="/advanced-reports" element={<AdvancedReportsPage />} />
       <Route path="/comprehensive-reports" element={<ComprehensiveReportsPage />} />
       <Route path="/bonus-rate" element={<BonusRateTable />} />
+      <Route path="/money-actions" element={<MoneyActionsLayout />} />
+      <Route path="/money-actions/debts" element={<EmployeeList />} />
     </Routes>
   );
 }

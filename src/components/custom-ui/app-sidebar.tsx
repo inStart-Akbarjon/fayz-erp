@@ -65,9 +65,9 @@ const data = {
       icon: IconCoin,
     },
     {
-      title: "Аналитика",
-      url: "/analytics",
-      icon: IconChartBar,
+      title: "Денежные действия",
+      url: "/money-actions",
+      icon: IconCoin,
     },
     {
       title: "Склад",
@@ -89,7 +89,7 @@ const data = {
       url: "/warehouse-reports",
       icon: IconReport,
     },
-          {
+      {
         title: "Расширенные отчеты",
         url: "/advanced-reports",
         icon: IconChartBar,
