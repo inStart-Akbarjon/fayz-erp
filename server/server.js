@@ -19,6 +19,13 @@ const exchangeRateRoutes = require('./routes/exchangeRateRoutes/exchangeRate');
 const warehouseReportRoutes = require('./routes/warehouseReportRoutes');
 const bonusRoutes = require("./routes/clientRoutes/bonus");
 const bonusRateRoutes = require('./routes/clientRoutes/bonusRate');
+const employeeRoutes = require('./routes/finance/employee/employeeRoutes');
+const employeeDebtRoutes = require('./routes/finance/employee/employeeDebtRoutes')
+const expenseRoutes = require("./routes/finance/expenses/expenseRoutes");
+const clientAccountRoutes = require("./routes/finance/prepayment/clientAccountRoutes");
+const clientPrepaymentRoutes = require("./routes/finance/prepayment/clientPrepaymentRoutes");
+
+
 
 dotenv.config();
 connectDB();
@@ -56,6 +63,11 @@ app.use('/api/client-debts', clientDebtRoutes);
 app.use('/api/product-categories', productCategoryRoutes);
 app.use('/api/exchange-rates', exchangeRateRoutes);
 app.use('/api/warehouse-reports', warehouseReportRoutes);
+app.use('/api/employees', employeeRoutes);
+app.use('/api/employee-debts', employeeDebtRoutes);
+app.use("/api/expenses", expenseRoutes);
+app.use("/api/client-accounts", clientAccountRoutes);
+app.use("/api/client-prepayments", clientPrepaymentRoutes);
 
 app.get('/api/ping', (req, res) => {
   res.json({ message: 'API is working!' });
